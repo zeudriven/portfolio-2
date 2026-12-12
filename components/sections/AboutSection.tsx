@@ -43,6 +43,25 @@ export default function AboutSection() {
           </Parallax>
         </div>
 
+        {/* ---- why me: the pitch video ---- */}
+        <div id="why-me" className="scroll-mt-20">
+          <SectionHeading icon="🎬" title="WHY ME" tone="purple" sub="A 2-minute pitch on who I am and what I bring to a team." />
+          <ScrollReveal>
+            <PixelPanel title="PITCH.MP4" accent="purple" icon={<span>▶</span>} glowing className="max-w-[960px] mx-auto neon-purple border-purple/60">
+              <video
+                src="/why-me/why-me.mp4"
+                poster="/why-me/poster.jpg"
+                controls
+                playsInline
+                preload="metadata"
+                className="block w-full aspect-video bg-black border-[3px] border-ink"
+              >
+                Your browser can&apos;t play this video.
+              </video>
+            </PixelPanel>
+          </ScrollReveal>
+        </div>
+
         {/* ---- stats: each tile at its own speed, so the row ripples as it passes ---- */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
           {journeyStats.map((s, i) => (
